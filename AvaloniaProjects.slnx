@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ImageHotspotEditor/ImageHotspotEditor.csproj" />
+  <Project Path="Personal/Personal.csproj" />
+</Solution>
